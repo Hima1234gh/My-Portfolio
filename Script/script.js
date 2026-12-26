@@ -68,7 +68,15 @@ const achievements = [
     org: 'Cognifyz Technologies',
     desc: 'Worked on AI-driven tasks, data models, web scraping with BeautifulSoup, and Django/Flask apps.',
     cert: '' // no button shown when empty
-  }
+  },
+  {
+  badge: 'Leadership',
+  year: '2026',
+  title: 'Advisory Committee Member',
+  org: 'STACS, SITRC Nashik',
+  desc: 'Serve on the Advisory Committee of STACS, the Computer Science student forum.',
+  cert: ''
+}
 ];
 
 const quotes = [
