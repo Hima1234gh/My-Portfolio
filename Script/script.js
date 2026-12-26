@@ -84,7 +84,10 @@ const quotes = [
 
 const readings = [
   ['Ashtadhyayi', 'How concise, rule-based formal grammar encodes complex linguistic structure.'],
-  ['Bhagavad Gita', 'Do your work, not what society expects.']
+  ['Bhagavad Gita', 'Do your work, not what society expects.'],
+  ['The Hidden Hindus Trilogy', 'We all have a purpose in our life.'],
+  ['Jnana Yoga by Swami Vivekananda', 'If there is an infinity, it can only be one.'],
+  ['Samsara: Enter the Valley of the Gods', "Reality is not the one you are seeing; it's the one you are experiencing."]
 ];
 
 const $ = id => document.getElementById(id);
