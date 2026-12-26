@@ -9,7 +9,10 @@ const projects = [
     name: 'Pyshell',
     tag: 'Shell',
     year: '2025',
-    images: ['Pyshell_1.png', 'Pyshell_2.png'],
+    images: [
+      '/Assets/Pyshell_1.png', 
+      '/Assets/Pyshell_2.png'
+    ],
     desc: 'A Bash-like Unix shell implemented in Python.\nPyShell is a lightweight Unix-style shell written in Python that mimics core Bash behavior.\nIt supports built-in commands, pipelines, redirection, environment variable expansion, command history with persistence, and tab completion using GNU Readline.\nThis project was built as a systems-level learning exercise, inspired by the Codecrafters Shell Challenge.',
     highlights: [
       'Command parsing with shlex',
@@ -25,9 +28,9 @@ const projects = [
     tag: 'Web Scraping',
     year: '2025',
     images: [
-      'webscrapper_3.png',
-      'webscrapper_2.png',
-      'webscrapper_1.png'
+      '/Assets/webscrapper_3.png',
+      '/Assets/webscrapper_2.png',
+      '/Assets/webscrapper_1.png'
 
     ], 
     desc: 'An interactive full-stack web scraping tool built with Python (Flask), BeautifulSoup, and modern HTML/CSS/JavaScript.',
@@ -56,7 +59,7 @@ const achievements = [
     title: 'Campus Lead & Contributor',
     org: 'Open Source Connect Global 2026',
     desc: 'Official Campus Lead onboarding contributors and tracking tasks on NexFellow.',
-    cert: 'osgc.png' // PDFs or external links work too
+    cert: '/Assets/osgc.png' // PDFs or external links work too
   },
   {
     badge: 'Internship',
