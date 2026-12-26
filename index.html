@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en" id="top">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Himanshu Pawar — Portfolio</title>
+<meta name="description" content="Personal brutalist portfolio of Himanshu Pawar from Nashik. Exploring NLP for Indian languages with Sanskrit, featuring interactive StPageFlip project books, quotes, and readings.">
+<meta name="theme-color" content="#ffd400">
+<meta property="og:title" content="Himanshu Pawar — Portfolio">
+<meta property="og:description" content="Exploring NLP for Indian languages, with help from Sanskrit.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23ffd400' stroke='%23111' stroke-width='8'/%3E%3Ctext x='50%25' y='57%25' text-anchor='middle' font-family='Arial Black,sans-serif' font-size='28' fill='%23111'%3EHP%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;700&family=Tiro+Devanagari+Sanskrit&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/page-flip@2.0.7/dist/js/page-flip.browser.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <nav aria-label="Main navigation">
+    <div class="nav-left">
+      <a class="logo-link" href="#top" id="logoLink" aria-label="Himanshu Pawar Home">HP</a>
+      <button type="button" class="theme-switch" id="themeBtn" role="switch" aria-checked="false" aria-label="Toggle dark mode">
+        <span class="thumb" aria-hidden="true"></span>
+        <span class="icon" aria-hidden="true">☀</span>
+        <span class="icon" aria-hidden="true">☾</span>
+      </button>
+    </div>
+    <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu</button>
+    <div class="nav-links" id="navLinks">
+      <a class="btn" href="#about">About</a>
+      <a class="btn" href="#projects">Projects</a>
+      <a class="btn" href="#quotes">Quotes</a>
+      <a class="btn" href="#readings">Readings</a>
+      <a class="btn" href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <section class="box y" style="margin-top:28px">
+    <p class="sa" lang="sa">अहं ब्रह्मास्मि</p>
+    <h1>Himanshu Pawar</h1>
+    <p>Exploring NLP for Indian languages, with help from Sanskrit.</p>
+    <p class="row" style="margin-bottom:0">
+      <a class="btn" href="#projects">See my projects</a>
+      <a class="btn" href="#contact">Contact me</a>
+    </p>
+  </section>
+
+  <section class="two" id="about">
+    <div class="box">
+      <h2>About me</h2>
+      <p style="margin:0">I’m a Computer Science undergraduate from Nashik (SITRC). I enjoy building with Python, Machine Learning, and practical web tools while exploring NLP for Indian languages.</p>
+    </div>
+    <div class="box">
+      <h2>My ambition</h2>
+      <p style="margin:0">To build reliable, grounded AI systems for Hindi and Marathi by studying how formal Sanskrit grammar can guide language understanding.</p>
+    </div>
+  </section>
+
+  <section class="box b">
+    <h2>What I’m exploring</h2>
+    <p style="margin:0">Can Sanskrit help reduce hallucination in AI models for Hindi and Marathi? I’m at the starting stage of this research.</p>
+  </section>
+
+  <section>
+    <h2>My toolkit</h2>
+    <ul class="tags">
+      <li>Python</li>
+      <li>Machine learning</li>
+      <li>NLP (exploring)</li>
+      <li>Linux</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <p>Pick a book to open it with realistic page-flip physics.</p>
+    <div class="shelf" id="shelf" role="region" aria-label="Project bookshelf"></div>
+  </section>
+
+  <section id="quotes">
+    <h2>Lines I keep</h2>
+    <div class="box r" id="quote" aria-live="polite">
+      <p id="q"></p>
+      <p id="by"></p>
+    </div>
+    <p class="row" style="margin-top:24px">
+      <button type="button" id="prev">Previous</button>
+      <button type="button" id="next">Next</button>
+      <button type="button" id="rand">Surprise me</button>
+      <strong id="count"></strong>
+    </p>
+  </section>
+
+  <section id="readings">
+    <h2>My readings</h2>
+    <div class="shelf" id="reads" role="region" aria-label="Reading list bookshelf"></div>
+    <p id="note" class="box" style="margin-top:20px" aria-live="polite">Pick a book to see what I took from it.</p>
+  </section>
+
+  <section id="contact" class="two">
+    <div class="box y">
+      <h2>Let’s talk</h2>
+      <p>Have a project, a paper idea, or a book to recommend? Write to me directly.</p>
+      <p class="row" id="links" style="margin-bottom:0"></p>
+    </div>
+    <form class="box" id="contactForm" novalidate>
+      <label for="who">Your name</label>
+      <input id="who" name="name" autocomplete="name" placeholder="Enter your name" required>
+      <label for="fromEmail">Your email</label>
+      <input id="fromEmail" name="email" type="email" autocomplete="email" placeholder="you@domain.com" required>
+      <label for="msg">Message</label>
+      <textarea id="msg" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+      <div class="row">
+        <button type="submit" id="send">Send email</button>
+        <button type="button" id="copy">Copy message</button>
+      </div>
+      <p id="status" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <footer>
+    <span>© <span id="year"></span> Himanshu Pawar, Nashik</span>
+    <div class="footer-links">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#quotes">Quotes</a>
+      <a href="#readings">Readings</a>
+      <a href="#contact">Contact</a>
+      <a href="#top">Top ↑</a>
+    </div>
+  </footer>
+</main>
+
+<dialog id="book" aria-label="Project book">
+  <div class="flip-stage">
+    <div id="flipMount"></div>
+  </div>
+  <div class="row" style="justify-content:center">
+    <button type="button" id="flipPrev">← Prev</button>
+    <strong id="flipCount" style="color:#fff">Cover</strong>
+    <button type="button" id="flipNext">Next →</button>
+    <button type="button" id="shut">Close book</button>
+  </div>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
