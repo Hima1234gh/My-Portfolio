@@ -18,23 +18,30 @@
 <body>
 <main>
   <nav aria-label="Main navigation">
-    <div class="nav-left">
-      <a class="logo-link" href="#top" id="logoLink" aria-label="Himanshu Pawar Home">HP</a>
-      <button type="button" class="theme-switch" id="themeBtn" role="switch" aria-checked="false" aria-label="Toggle dark mode">
-        <span class="thumb" aria-hidden="true"></span>
-        <span class="icon" aria-hidden="true">☀</span>
-        <span class="icon" aria-hidden="true">☾</span>
-      </button>
-    </div>
-    <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu</button>
-    <div class="nav-links" id="navLinks">
-      <a class="btn" href="#about">About</a>
-      <a class="btn" href="#projects">Projects</a>
-      <a class="btn" href="#quotes">Quotes</a>
-      <a class="btn" href="#readings">Readings</a>
-      <a class="btn" href="#contact">Contact</a>
-    </div>
-  </nav>
+  <div class="nav-left">
+    
+    <button type="button" class="theme-switch" id="themeBtn" role="switch" aria-checked="false" aria-label="Toggle dark mode">
+      <span class="thumb" aria-hidden="true"></span>
+      <span class="icon" aria-hidden="true">☀</span>
+      <span class="icon" aria-hidden="true">☾</span>
+    </button>
+  </div>
+
+  <div class="nav-right">
+    <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">
+      Menu ☰
+    </button>
+  </div>
+
+  <div class="nav-links" id="navLinks">
+    <a class="btn" href="#about">About</a>
+    <a class="btn" href="#projects">Projects</a>
+    <a class="btn" href="#achievements">Achievements</a>
+    <a class="btn" href="#quotes">Quotes</a>
+    <a class="btn" href="#readings">Readings</a>
+    <a class="btn" href="#contact">Contact</a>
+  </div>
+</nav>
 
   <section class="box y" style="margin-top:28px">
     <p class="sa" lang="sa">अहं ब्रह्मास्मि</p>
@@ -77,6 +84,11 @@
     <p>Pick a book to open it with realistic page-flip physics.</p>
     <div class="shelf" id="shelf" role="region" aria-label="Project bookshelf"></div>
   </section>
+  
+  <section id="achievements">
+  <h2>Achievements</h2>
+  <div class="ach-grid" id="achGrid"></div>
+</section>
 
   <section id="quotes">
     <h2>Lines I keep</h2>
@@ -142,6 +154,9 @@
     <button type="button" id="flipNext">Next →</button>
     <button type="button" id="shut">Close book</button>
   </div>
+</dialog>
+<dialog id="imgZoom" onclick="this.close()">
+  <img id="zoomedImg" alt="Full size preview">
 </dialog>
 
 <script src="script.js"></script>
