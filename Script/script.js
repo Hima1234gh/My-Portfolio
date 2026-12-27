@@ -1,4 +1,5 @@
 const me = {
+  web3key: 'GMAIL_API',
   email: 'yes.himanshu07@gmail.com',
   github: 'https://github.com/Hima1234gh',
   linkedin: 'https://www.linkedin.com/in/himanshu-pawar-b197b220b'
